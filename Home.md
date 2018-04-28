@@ -2,12 +2,8 @@
 
 This page describes the map and user interface.
 
-The Map will make available the following **basic layers**:
+The Map will make available the following [Basic Layers](Basic-Layers):
 
-* states
-* cities
-* county divisions
-* zipcode
 
 The Map will make available the following **social media layers**:
 
