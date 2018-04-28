@@ -7,5 +7,5 @@ The Map will make available the following [Basic Layers](Basic-Layers).
 
 The Map will make available the following **social media layers**:
 
-* Twitter
+* [Twitter](Twitter-Layer)
 * Instagram
