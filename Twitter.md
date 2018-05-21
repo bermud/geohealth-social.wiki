@@ -2,7 +2,7 @@
 
 The Twitter layer contains tweets related to opioid use and recovery. Using the Python Twitter Tools API ([https://pypi.org/project/twitter/](https://pypi.org/project/twitter/)), tweets around opioid use were collected and stored in JSON files. 
 
-##First Set of Tweets
+## First Set of Tweets
 We developed several sets of keywords for search queries.
 
 ### Opioid use and behavior
@@ -14,7 +14,7 @@ We developed several sets of keywords for search queries.
 ### Street names of opioids
 * Oxys OR OxyCotton OR oxy OR roxies OR roxys OR oxycotin OR lortab OR tabbers OR Hydros OR Perc OR Percs OR Ercs OR Greenies OR dillies OR painkiller OR painkillers OR pain killer OR pain killers OR pain pills OR pain pill OR smack OR dope OR skag
 
-##Second Set of Tweets
+## Second Set of Tweets
 More keywords were generated.
 ### For tweets using the pharmaceutical names
 * need OR want OR max OR too many OR pop OR popping OR not enough OR another OR buy OR sell OR trade OR share OR spend OR bring OR steal OR popped
