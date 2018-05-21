@@ -1,6 +1,6 @@
 # Overview
 
-The Twitter layer contains tweets related to opioid use and recovery. Using the Python Twitter Tools API ([https://pypi.org/project/twitter/](https://pypi.org/project/twitter/)), tweets around opioid use were collected and stored in JSON files. 
+The Twitter layer contains tweets related to opioid use and recovery. Using the Python Twitter Tools API ([https://pypi.org/project/twitter/](https://pypi.org/project/twitter/)), tweets around opioid use were collected and stored in JSON files. (Note: This API appears to return only the first 15 results of a search.)
 
 ## First Set of Tweets
 We developed several sets of keywords for search queries.
@@ -34,6 +34,6 @@ Additional keywords were generated, and searched using the same geographic limit
 overdoes OR opioidcrisis OR recovery OR formeraddict OR relapse OR safeinjectionsites OR dependency
 
 # Geocoding
-To geocode the Twitter layer a python script was created with a for loop that had an elif statement. This script introduces some random variability to the city location of each tweet in order to prevent tweets from being stacked on each other.
+We transformed the output using a Python script.  The script kept only the tweet properties we were interested in and geocoded each Tweet, using the GeoPy library where necessary ([https://geopy.readthedocs.io/en/stable/](https://geopy.readthedocs.io/en/stable/)). In order to display the Tweets as points on a map, we need each to have a set of lat/long coordinates.  We created a series of if...else statements to account for the various ways Twitter describes location.
 
-This loop looks for tweets in the JSON files that already had precise coordinates first. Then if looks for tweets with an identified city and uses the existing bounding boxes to generate a random, but central coordinate for that city. If there is no city identified, it will use the user's self identified profile location along with geopy's geocoding function to get a coordinates. Finally, if there is no available location data, a random coordinate in Maryland will be generated.
+If a tweet had precise coordinates already, those were kept. If a tweet has a city-level location, the script finds the lat/long center point of the city's bounding box and then randomly adds or subtracts a fraction.  This randomization serves to prevent multiple tweets being stacked on top of each other in the map. If a tweet has no city identified, the script uses the user's self identified profile location along with geopy's geocoding function to generate coordinates. Finally, if there is no available location data, a random lat/long point in Maryland will be generated.
