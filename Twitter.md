@@ -26,11 +26,10 @@ These keywords were combined with a geographic limiter to limit our search to Ma
 * Panhandle: 39.660027,-78.7818776,60km
 
 ## Second Set of Tweets
-More keywords were generated.
+Additional keywords were generated, and searched using the same geographic limits.
 ### For tweets using the pharmaceutical names
 * need OR want OR max OR too many OR pop OR popping OR not enough OR another OR buy OR sell OR trade OR share OR spend OR bring OR steal OR popped
 * opiod OR opioids OR narcan OR opiates OR suboxone OR methadone OR hydromorphone OR dilaudid OR overdose
-
 ### For tweets around rehabilitation and recovery
 overdoes OR opioidcrisis OR recovery OR formeraddict OR relapse OR safeinjectionsites OR dependency
 
