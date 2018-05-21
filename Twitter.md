@@ -31,7 +31,7 @@ Additional keywords were generated, and searched using the same geographic limit
 * need OR want OR max OR too many OR pop OR popping OR not enough OR another OR buy OR sell OR trade OR share OR spend OR bring OR steal OR popped
 * opiod OR opioids OR narcan OR opiates OR suboxone OR methadone OR hydromorphone OR dilaudid OR overdose
 ### For tweets around rehabilitation and recovery
-overdoes OR opioidcrisis OR recovery OR formeraddict OR relapse OR safeinjectionsites OR dependency
+* overdoes OR opioidcrisis OR recovery OR formeraddict OR relapse OR safeinjectionsites OR dependency
 
 # Geocoding
 We transformed the output using a Python script.  The script kept only the tweet properties we were interested in and geocoded each Tweet, using the GeoPy library where necessary ([https://geopy.readthedocs.io/en/stable/](https://geopy.readthedocs.io/en/stable/)). In order to display the Tweets as points on a map, we need each to have a set of lat/long coordinates.  We created a series of if...else statements to account for the various ways Twitter describes location.
