@@ -1,0 +1,22 @@
+# Overview
+
+The Twitter layer contains tweets related to opioid use and recovery. Using twitter API and python, tweets around opioid use were collected and stored in JSON files. Below are the following queries and terms used to find these tweets:
+
+## For tweets using the street names
+* need OR want OR needing OR wanting OR too many OR two OR three OR double OR too much OR overdose OR crash OR strong enough OR max OR too many OR enough OR pop OR popping OR not enough OR another OR popped OR buy OR sell OR trade OR share OR spend OR bring OR steal
+
+* Oxys OR OxyCotton OR oxy OR roxies OR roxys OR oxycotin OR lortab OR tabbers OR Hydros OR Perc OR Percs OR Ercs OR Greenies OR dillies OR painkiller OR painkillers OR pain killer OR pain killers OR pain pills OR pain pill OR smack OR dope OR skag
+
+
+## For tweets using the pharmaceutical names
+* need OR want OR max OR too many OR pop OR popping OR not enough OR another OR buy OR sell OR trade OR share OR spend OR bring OR steal OR popped
+
+* opiod OR opioids OR narcan OR opiates OR suboxone OR methadone OR hydromorphone OR dilaudid OR overdose
+
+## For tweets around rehabilitation and recovery
+overdoes OR opioidcrisis OR recovery OR formeraddict OR relapse OR safeinjectionsites OR dependency
+
+# Geocoding
+To geocode the Twitter layer a python script was created with a for loop that had an elif statement. This script introduces some random variability to the city location of each tweet in order to prevent tweets from being stacked on each other.
+
+This loop looks for tweets in the JSON files that already had precise coordinates first. Then if looks for tweets with an identified city and uses the existing bounding boxes to generate a random, but central coordinate for that city. If there is no city identified, it will use the user's self identified profile location along with geopy's geocoding function to get a coordinates. Finally, if there is no available location data, a random coordinate in Maryland will be generated.
