@@ -14,6 +14,11 @@ We developed several sets of keywords for search queries.
 ### Street names of opioids
 * Oxys OR OxyCotton OR oxy OR roxies OR roxys OR oxycotin OR lortab OR tabbers OR Hydros OR Perc OR Percs OR Ercs OR Greenies OR dillies OR painkiller OR painkillers OR pain killer OR pain killers OR pain pills OR pain pill OR smack OR dope OR skag
 
+Because the Python Twitter Tools API appears to have a character limit for queries, the street names list was broken into two sections when running queries.  Each set of 'behavior' keywords was run with the list of street names like so:
+*(need OR want OR needing OR wanting) AND (Oxys OR OxyCotton OR oxy OR roxies OR roxys OR oxycotin OR lortab OR tabbers OR Hydros OR Perc OR Percs OR Ercs)
+*(need OR want OR needing OR wanting) AND (Greenies OR dillies OR painkiller OR painkillers OR pain killer OR pain killers OR pills OR smack OR skag)
+  
+
 ## Second Set of Tweets
 More keywords were generated.
 ### For tweets using the pharmaceutical names
