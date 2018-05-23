@@ -5,7 +5,7 @@ The Twitter layer contains tweets related to opioid use and recovery. Using the 
 The Twitter API requires that the user have a twitter account and verified token. The tokens were stored in a Text file that was referred to in the python script.The [projectTest.py](https://github.com/bermud/geohealth-social/blob/master/analytics/projectTest.py) in the analytics folder contains the reference. 
 
 ## First Set of Tweets
-We developed several sets of keywords for search queries.
+We developed several sets of keywords for search queries. The [projectTest.py](https://github.com/bermud/geohealth-social/blob/master/analytics/projectTest.py) in the analytics folder is the script used to extract these tweets.
 
 ### Opioid use and behavior
 * need OR want OR needing OR wanting
