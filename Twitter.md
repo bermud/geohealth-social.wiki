@@ -2,6 +2,8 @@
 
 The Twitter layer contains tweets related to opioid use and recovery. Using the Python Twitter Tools API ([https://pypi.org/project/twitter/](https://pypi.org/project/twitter/)), tweets around opioid use were collected and stored in JSON files. (Note: This API appears to return only the first 15 results of a search.)
 
+The Twitter API requires that the user have a twitter account and verified token. The tokens were stored in a Text file that was referred to in the python script.
+
 ## First Set of Tweets
 We developed several sets of keywords for search queries.
 
